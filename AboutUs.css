@@ -1,0 +1,238 @@
+/* استيراد الخط الفخم للعناوين */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+/* إعادة ضبط وتصفير المتصفح */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f8f9fa;
+  color: #1a1a1a;
+  line-height: 1.6;
+}
+
+/* 1. قسم الهيرو المباشر */
+.hero-section {
+  position: relative;
+  width: 100%;
+  height: 85vh;
+  background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding: 0 8%;
+}
+
+.hero-card {
+  background-color: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  padding: 50px;
+  max-w: 500px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+  border: 1px solid rgba(255,255,255,0.4);
+}
+
+.section-tag {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #065f46;
+  font-weight: bold;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 15px;
+}
+
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+  color: #111;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.hero-card h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.hero-card p {
+  color: #555;
+  font-size: 14px;
+}
+
+/* الفراغات البيضاء بين الأقسام */
+.spacer {
+  background-color: #ffffff;
+  height: 100px;
+  width: 100%;
+}
+
+/* 2. الهيكل العام للأقسام (نظام الجريد المحكم) */
+.section-container {
+  max-w: 1200px;
+  margin: 0 auto;
+  padding: 0 4%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.bg-white-section {
+  background-color: #ffffff;
+  padding-bottom: 100px;
+}
+
+.bg-gray-section {
+  background-color: #f3f6fa;
+  padding: 100px 0;
+}
+
+.text-block h2 {
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+.text-block p {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* معرض الصور لقسم Mission */
+.image-gallery-mission {
+  display: grid;
+  grid-template-columns: 7fr 5fr;
+  gap: 20px;
+  align-items: center;
+}
+
+.image-gallery-mission img:nth-child(1) {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+.image-gallery-mission img:nth-child(2) {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+  margin-top: 40px;
+}
+
+/* صورة قسم الحرفية الكبيرة */
+.large-craft-img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.05);
+}
+
+/* المميزات والأيقونات في سيكشن الحرفية */
+.features-list {
+  margin-top: 40px;
+}
+
+.feature-item {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.feature-icon {
+  color: #065f46;
+  font-size: 22px;
+}
+
+.feature-text h4 {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.feature-text p {
+  color: #777;
+  font-size: 12px;
+}
+
+/* ==================== 3. تظبيط آخر الصفحة (SUSTAINABILITY) بالملي ==================== */
+.sustainability-section {
+  background-color: #ffffff;
+  padding: 100px 0;
+  text-align: center;
+  width: 100%;
+}
+
+.sustainability-section h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.sustainability-section p.sub-title {
+  max-w: 600px;
+  margin: 0 auto 60px auto;
+  color: #666;
+  font-size: 14px;
+  padding: 0 20px;
+}
+
+/* شبكة الكروت التلاتة التحتانية */
+.cards-grid {
+  max-w: 1200px;
+  margin: 0 auto;
+  padding: 0 4%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* تضمن تقسيم الـ 3 كروت بالتساوي تماماً */
+  gap: 30px;
+}
+
+.card {
+  background-color: #e4ecf8;
+  padding: 40px 30px;
+  text-align: left;
+  height: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 2px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+}
+
+.card-icon {
+  font-size: 24px;
+  color: #333;
+  display: flex;
+  align-items: center;
+}
+
+.card-content h3 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.card-content p {
+  color: #555;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* التجاوب مع الموبايل */
+@media (max-width: 768px) {
+  .section-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .cards-grid {
+    grid-template-columns: 1fr; /* كارت واحد تحت بعض في الموبايل */
+    gap: 20px;
+  }
+  .image-gallery-mission img:nth-child(2) {
+    margin-top: 0;
+  }
+}
